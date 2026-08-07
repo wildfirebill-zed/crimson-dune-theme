@@ -1,0 +1,8 @@
+id = "crimson-dune-theme"
+name = "Crimson Dune Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "A crimson dune theme for Zed."
+repository = "https://github.com/example/crimson-dune-theme"
+themes = ["./themes/crimson-dune.json"]
